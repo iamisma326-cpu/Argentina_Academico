@@ -4,7 +4,7 @@
 <head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>Panel · IESTP Argentina</title><link rel="stylesheet" href="<%: Url.Content("~/estilos.css") %>"/></head>
 <body>
-<header><img src="<%: Url.Content("~/escudo.gif") %>" alt="IESTP Argentina"/>
+<header><img src="<%: Url.Content("~/escudo.gif?v=2") %>" alt="IESTP Argentina"/>
 <div><strong>IESTP Argentina</strong><small>Matrícula y Tesorería</small></div>
 <nav><a href="<%: Url.Content("~/Panel") %>">Panel</a><a href="<%: Url.Content("~/Clave.aspx") %>">Contraseña y sesión</a></nav>
 <span><%: Model.Nombre %> · <%: Model.Rol %></span></header>

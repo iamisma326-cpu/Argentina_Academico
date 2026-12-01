@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Web.Security;
 using System.Web.UI;
 
@@ -6,7 +6,6 @@ namespace Argentina.PresentacionWeb
 {
     public partial class Sitio : MasterPage
     {
-        protected System.Web.UI.WebControls.HyperLink BandejaLink;
         protected void Page_Load(object s, EventArgs e)
         {
             var u = ((PaginaBase)Page).Cuenta;
@@ -15,6 +14,9 @@ namespace Argentina.PresentacionWeb
             TramitesLink.Visible = u.Rol == "Alumno" || u.Rol == "Tesoreria" || u.Rol == "Secretaria" || u.Rol == "Direccion";
             Galeria.Visible = u.Rol == "Secretaria";
             Config.Visible = u.Rol == "Administrador";
+            // Gestión solo para roles que realmente la usan
+            if (GestionLink != null)
+                GestionLink.Visible = u.Rol == "Secretaria" || u.Rol == "Administrador" || u.Rol == "Administracion" || u.Rol == "Soporte" || u.Rol == "Direccion";
             Identidad.Text = Server.HtmlEncode(u.Nombre + " · " + u.Rol);
         }
 
@@ -23,7 +25,6 @@ namespace Argentina.PresentacionWeb
             FormsAuthentication.SignOut();
             Session.Clear();
             Session.Abandon();
-
         }
     }
 }

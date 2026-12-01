@@ -1815,9 +1815,10 @@ IF NOT EXISTS (SELECT 1
     THROW 51000, N'Acceso denegado.', 1;
 IF @Codigo = 'FERIADO'
     BEGIN
-        IF NOT EXISTS (SELECT 1
-                       FROM   Feriados
-                       WHERE  Fecha = @Fecha)
+        UPDATE Feriados
+        SET    Descripcion = @Texto
+        WHERE  Fecha = @Fecha;
+        IF @@ROWCOUNT = 0
             INSERT  Feriados
             VALUES (@Fecha, @Texto);
     END
@@ -2000,19 +2001,19 @@ IF NOT EXISTS (SELECT 1
 IF NOT EXISTS (SELECT 1
                FROM   Periodos)
     INSERT  Periodos (Nombre, Inicio, Fin, Activo, Tarifa)
-    VALUES          (CONCAT(YEAR(GETDATE()), N' - Práctica'), DATEFROMPARTS(YEAR(GETDATE()), 1, 1), DATEFROMPARTS(YEAR(GETDATE()), 12, 31), 1, 200);
+    VALUES          (CONCAT(N'2026-II · ', YEAR(GETDATE())), DATEFROMPARTS(YEAR(GETDATE()), 1, 1), DATEFROMPARTS(YEAR(GETDATE()), 12, 31), 1, 200);
 
 IF NOT EXISTS (SELECT 1
                FROM   Usuarios
                WHERE  Login = 'tesoreria')
     INSERT  Usuarios (Login, Nombre, Rol, Clave, CambiarClave)
-    VALUES          ('tesoreria', N'Lucía Mendoza Rojas', 'Tesoreria', '100000:M4pMjfSWZKTQ15UevYgbeA==:n33eQEvaalqN7pgEQw3iOSCld4N/k5Jp4SHxYiy0pqI=', 1);
+    VALUES          ('tesoreria', N'Lucía Patricia Mendoza Rojas', 'Tesoreria', '100000:M4pMjfSWZKTQ15UevYgbeA==:n33eQEvaalqN7pgEQw3iOSCld4N/k5Jp4SHxYiy0pqI=', 1);
 
 IF NOT EXISTS (SELECT 1
                FROM   Usuarios
                WHERE  Login = 'secretaria')
     INSERT  Usuarios (Login, Nombre, Rol, Clave, CambiarClave)
-    VALUES          ('secretaria', N'Patricia Salazar León', 'Secretaria', '100000:ZiGM+DSvEbtI1KEe3CrTRw==:36eKUlP7ch8hJ8DA3veQABibnaGYGj7X7btz+pZT384=', 1);
+    VALUES          ('secretaria', N'Patricia Elena Salazar León', 'Secretaria', '100000:ZiGM+DSvEbtI1KEe3CrTRw==:36eKUlP7ch8hJ8DA3veQABibnaGYGj7X7btz+pZT384=', 1);
 
 IF NOT EXISTS (SELECT 1
                FROM   Usuarios
@@ -2042,7 +2043,7 @@ IF NOT EXISTS (SELECT 1
                FROM   Usuarios
                WHERE  Login = 'alumno')
     INSERT  Usuarios (Login, Nombre, Rol, Clave, CambiarClave)
-    VALUES          ('alumno', N'Ana Quispe Flores', 'Alumno', '100000:4HcbQu9o1RDhAIZ6BvxgzQ==:AQBCuGoeWT6D5OnIXZ4dgF17pkobRqXzq3Lk+x4q5IQ=', 1);
+    VALUES          ('alumno', N'Ana Lucía Quispe Flores', 'Alumno', '100000:4HcbQu9o1RDhAIZ6BvxgzQ==:AQBCuGoeWT6D5OnIXZ4dgF17pkobRqXzq3Lk+x4q5IQ=', 1);
 
 IF NOT EXISTS (SELECT 1
                FROM   Estudiantes
@@ -2051,7 +2052,7 @@ IF NOT EXISTS (SELECT 1
                                    WHERE  Login = 'alumno'))
     INSERT Estudiantes (UsuarioId, Dni, CarreraId, Ciclo, Seccion, Turno, Ingresante)
     SELECT Id,
-           '90000001',
+           '71234567',
            1,
            1,
            'A',
@@ -2064,7 +2065,7 @@ IF NOT EXISTS (SELECT 1
                FROM   Usuarios
                WHERE  Login = 'regular')
     INSERT  Usuarios (Login, Nombre, Rol, Clave, CambiarClave)
-    VALUES          ('regular', N'Luis Ramos Castillo', 'Alumno', '100000:y7KrdaZNl8B3ORjXbcfYaQ==:+XwBWI8AUYdt+XTD5vzSAVvX5RUKrWofMSNtk6Edt2w=', 1);
+    VALUES          ('regular', N'Luis Fernando Ramos Castillo', 'Alumno', '100000:y7KrdaZNl8B3ORjXbcfYaQ==:+XwBWI8AUYdt+XTD5vzSAVvX5RUKrWofMSNtk6Edt2w=', 1);
 
 IF NOT EXISTS (SELECT 1
                FROM   Estudiantes
@@ -2073,7 +2074,7 @@ IF NOT EXISTS (SELECT 1
                                    WHERE  Login = 'regular'))
     INSERT Estudiantes (UsuarioId, Dni, CarreraId, Ciclo, Seccion, Turno, Ingresante)
     SELECT Id,
-           '90000002',
+           '72345678',
            1,
            2,
            'A',
@@ -2086,7 +2087,7 @@ IF NOT EXISTS (SELECT 1
                FROM   Usuarios
                WHERE  Login = 'valeria')
     INSERT  Usuarios (Login, Nombre, Rol, Clave, CambiarClave)
-    VALUES          ('valeria', N'Valeria Medina López', 'Alumno', '100000:8ydsLgzAnSn/UVyjYBiRfw==:6f9vqlIn3AH5yOTQxlPAAWhrDdoKamzQgdApWEMjLQk=', 1);
+    VALUES          ('valeria', N'Valeria Alessandra Medina López', 'Alumno', '100000:8ydsLgzAnSn/UVyjYBiRfw==:6f9vqlIn3AH5yOTQxlPAAWhrDdoKamzQgdApWEMjLQk=', 1);
 
 IF NOT EXISTS (SELECT 1
                FROM   Estudiantes
@@ -2095,7 +2096,7 @@ IF NOT EXISTS (SELECT 1
                                    WHERE  Login = 'valeria'))
     INSERT Estudiantes (UsuarioId, Dni, CarreraId, Ciclo, Seccion, Turno, Ingresante)
     SELECT Id,
-           '90000003',
+           '73456789',
            2,
            1,
            'A',
@@ -2108,7 +2109,7 @@ IF NOT EXISTS (SELECT 1
                FROM   Usuarios
                WHERE  Login = 'diego')
     INSERT  Usuarios (Login, Nombre, Rol, Clave, CambiarClave)
-    VALUES          ('diego', N'Diego Paredes Silva', 'Alumno', '100000:oZb2AqXXRki8jReDpx9zQQ==:Cjxmb9WPSbkPVmsUjho0acQM6Abz5flIopqrbYsbajk=', 1);
+    VALUES          ('diego', N'Diego Alonso Paredes Silva', 'Alumno', '100000:oZb2AqXXRki8jReDpx9zQQ==:Cjxmb9WPSbkPVmsUjho0acQM6Abz5flIopqrbYsbajk=', 1);
 
 IF NOT EXISTS (SELECT 1
                FROM   Estudiantes
@@ -2117,7 +2118,7 @@ IF NOT EXISTS (SELECT 1
                                    WHERE  Login = 'diego'))
     INSERT Estudiantes (UsuarioId, Dni, CarreraId, Ciclo, Seccion, Turno, Ingresante)
     SELECT Id,
-           '90000004',
+           '74567890',
            2,
            2,
            'A',

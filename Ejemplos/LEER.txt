@@ -1,0 +1,5 @@
+Archivos ficticios para recorrer el flujo.
+Use Requisitos_Demo.pdf como expediente, Declaracion_Demo.pdf para fraccionamiento y Foto_Demo.png como imagen de prueba.
+Los vouchers de muestra NO acreditan depósitos. Solo se usan para una demostración académica.
+El formulario solicita fecha: use la fecha actual. Operación: DEMO-00001 (cambie para otro pago).
+No realice depósitos reales para probar esta aplicación.

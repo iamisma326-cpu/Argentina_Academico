@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495" height="396" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 396" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495" height="396"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-396)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="25" y="342" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="184.96" y="371" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,742) scale(1,-1)">Alumno: inicia solicitud</text>
+			<text x="154.453" y="354" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,708) scale(1,-1)">Presenta boleta PDF o documento de ingreso.</text>
+			<path d="M 247,342 L 247,330 Z" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="243 333, 247 328, 251 333" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,35%,32%); fill-rule: evenodd;"/>
+			<rect x="25" y="276" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="185.576" y="305" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,610) scale(1,-1)">Alumno: presenta pago</text>
+			<text x="147.20350000000002" y="288" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,576) scale(1,-1)">Adjunta voucher PDF, operación, fecha e importe.</text>
+			<path d="M 247,276 L 247,264 Z" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="243 267, 247 262, 251 267" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,35%,32%); fill-rule: evenodd;"/>
+			<rect x="25" y="210" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="168.757" y="239" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,478) scale(1,-1)">Tesorería: coteja documentos</text>
+			<text x="152.464" y="222" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,444) scale(1,-1)">Si observa, el alumno corrige y vuelve a enviar.</text>
+			<path d="M 247,210 L 247,198 Z" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="243 201, 247 196, 251 201" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,35%,32%); fill-rule: evenodd;"/>
+			<rect x="25" y="144" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="154.6935" y="173" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,346) scale(1,-1)">Pago validado: matrícula habilitada</text>
+			<text x="133.447" y="156" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,312) scale(1,-1)">El alumno selecciona unidades y sube su foto JPG/PNG.</text>
+			<path d="M 247,144 L 247,132 Z" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="243 135, 247 130, 251 135" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,35%,32%); fill-rule: evenodd;"/>
+			<rect x="25" y="78" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="166.293" y="107" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,214) scale(1,-1)">Secretaría: revisión académica</text>
+			<text x="130.9405" y="90" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,180) scale(1,-1)">Consulta boleta, pago validado y foto; confirma u observa.</text>
+			<path d="M 247,78 L 247,66 Z" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="243 69, 247 64, 251 69" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,35%,32%); fill-rule: evenodd;"/>
+			<rect x="25" y="12" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="191.68099999999998" y="41" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,82) scale(1,-1)">Matrícula confirmada</text>
+			<text x="115.43799999999999" y="24" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,48) scale(1,-1)">Se descuenta vacante, se conserva historial y se habilita el cargo.</text>
+		</g>
+	</g>
+</svg>

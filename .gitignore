@@ -1,0 +1,17 @@
+﻿**/.vs/
+**/bin/
+**/obj/
+**/packages/
+*.user
+*.suo
+*.mdf
+*.ldf
+*.bak
+**/Accesos_temporales.csv
+**/Web.local.config
+
+**/App_Data/Correos/
+*.eml
+*.bak
+*.mdf
+*.ldf

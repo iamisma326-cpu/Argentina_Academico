@@ -1,0 +1,8 @@
+﻿CORRECCION DE COMPILACION
+
+1. Argentina.PresentacionWeb.csproj: referencia System.Data.DataSetExtensions para filtros de DataTable con AsEnumerable y CopyToDataTable.
+2. Views/Web.config: ViewTypeParserFilter de ASP.NET MVC para interpretar la vista ASPX tipada.
+
+Verificacion adicional posterior a la guia: MSBuild de Visual Studio 2026 Insiders, solucion Debug, compilacion correcta de los cuatro proyectos. aspnet_compiler .NET Framework 4.8: precompilacion completa correcta, codigo de salida 0.
+
+No se modificaron scripts SQL, datos ni credenciales. No reinstalar la base para aplicar esta correccion. Sigue pendiente la prueba completa conectada a SQL Server.

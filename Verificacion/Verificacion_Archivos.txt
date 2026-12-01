@@ -1,0 +1,8 @@
+﻿Argentina.AccesoDatos.csproj: referencias y archivos presentes
+Argentina.Entidades.csproj: referencias y archivos presentes
+Argentina.LogicaNegocio.csproj: referencias y archivos presentes
+Argentina.PresentacionWeb.csproj: referencias y archivos presentes
+Textos fuente UTF-8 sin carácter de reemplazo
+14 hashes iniciales verificados con Argentina2026!
+Instalación completa incluye exactamente el SQL de actualización
+XML de configuración válido

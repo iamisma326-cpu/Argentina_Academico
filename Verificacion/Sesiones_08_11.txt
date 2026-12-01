@@ -1,0 +1,12 @@
+﻿Revisión 12/11/2026
+PASÓ: reconstrucción Debug de cuatro proyectos con MSBuild Visual Studio 18 Insiders.
+PASÓ: aspnet_compiler de .NET Framework 4.8 sobre páginas/vistas/master finales.
+PASÓ: sintaxis de scripts SQL con TSql160Parser.
+PASÓ: SqlMetal validó Academico.dbml.
+PASÓ: hash PBKDF2, contraseña correcta, incorrecta y hash inválido.
+NO EJECUTADO CONTRA SQL: pruebas integradas; LocalDB/servidor predeterminado no accesibles.
+NO PROBADO: entrega de SMTP externo. No se enviaron correos.
+Los registros previos de esta carpeta pertenecen a otra versión.
+
+NAVEGACIÓN HTTP: IIS Express no se mantuvo disponible en este entorno; no se afirma una prueba de navegación autenticada.
+GMAIL: servidor, remitente, puerto y TLS preparados; sin secreto y modo Archivo por defecto.

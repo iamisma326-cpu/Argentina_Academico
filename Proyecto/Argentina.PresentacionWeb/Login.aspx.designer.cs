@@ -1,0 +1,1 @@
+﻿namespace Argentina.PresentacionWeb { public partial class Login { protected global::System.Web.UI.WebControls.Login Acceso; } }

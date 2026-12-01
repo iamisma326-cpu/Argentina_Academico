@@ -1,0 +1,46 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="Current" DefaultTargets="Build">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)'==''">Debug</Configuration>
+    <Platform Condition="'$(Platform)'==''">AnyCPU</Platform>
+    <ProjectGuid>{BE87EAF8-3E7E-4701-B108-19117BD85661}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Argentina.LogicaNegocio</RootNamespace>
+    <AssemblyName>Argentina.LogicaNegocio</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <LangVersion>7.3</LangVersion>
+    <OutputPath>bin/$(Configuration)/</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AcademicoBLL.cs" />
+    <Compile Include="GestionBLL.cs" />
+    <Compile Include="PdfSimple.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Argentina.Entidades\Argentina.Entidades.csproj">
+      <Project>{01150089-62DB-40CA-9488-4E14243B5C97}</Project>
+      <Name>Argentina.Entidades</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Argentina.AccesoDatos\Argentina.AccesoDatos.csproj">
+      <Project>{CA8A29F8-B4FC-48D4-98D3-D4954FEF0524}</Project>
+      <Name>Argentina.AccesoDatos</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+<ItemGroup>
+<Compile Include="EstudianteLinqBLL.cs" />
+<Compile Include="ServicioCorreoBLL.cs" />
+</ItemGroup>
+</Project>

@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="ArgentinaAcademico" Class="AcademicoDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+<Table Name="dbo.Usuarios" Member="Usuarios"><Type Name="UsuariosLinq">
+<Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" CanBeNull="false" IsPrimaryKey="true" IsDbGenerated="true" AutoSync="OnInsert" />
+<Column Name="Login" Type="System.String" DbType="NVarChar(80) NOT NULL" CanBeNull="false" />
+<Column Name="Nombre" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+<Column Name="Rol" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+<Column Name="Clave" Type="System.String" DbType="NVarChar(300) NOT NULL" CanBeNull="false" />
+<Column Name="Activo" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+<Column Name="Bloqueo" Type="System.DateTime" DbType="DateTime2" CanBeNull="true" />
+<Column Name="CambiarClave" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+<Column Name="Correo" Type="System.String" DbType="NVarChar(254)" CanBeNull="true" />
+</Type></Table>
+<Table Name="dbo.Estudiantes" Member="Estudiantes"><Type Name="EstudiantesLinq">
+<Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" CanBeNull="false" IsPrimaryKey="true" IsDbGenerated="true" AutoSync="OnInsert" />
+<Column Name="UsuarioId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+<Column Name="Dni" Type="System.String" DbType="Char(8) NOT NULL" CanBeNull="false" />
+<Column Name="CarreraId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+<Column Name="Ciclo" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+<Column Name="Seccion" Type="System.String" DbType="NVarChar(10) NOT NULL" CanBeNull="false" />
+<Column Name="Turno" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+<Column Name="Ingresante" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+</Type></Table>
+<Table Name="dbo.Carreras" Member="Carreras"><Type Name="CarrerasLinq">
+<Column Name="Id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" IsPrimaryKey="true" />
+<Column Name="Nombre" Type="System.String" DbType="NVarChar(150) NOT NULL" CanBeNull="false" />
+<Column Name="AdmiteIngresantes" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+</Type></Table>
+</Database>

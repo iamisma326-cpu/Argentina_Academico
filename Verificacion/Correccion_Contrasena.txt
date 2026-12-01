@@ -1,0 +1,7 @@
+﻿CAMBIO DE CONTRASENA
+
+La escritura ahora usa ExecuteNonQuery en lugar de Consultar/DataTable.Load. Tras guardarla, la capa de negocio vuelve a leer el usuario y comprueba la clave nueva y CambiarClave=0. La pantalla muestra confirmacion explicita; si no la muestra, no se debe asumir un cambio exitoso.
+
+MSBuild Debug: correcto. La nueva precompilacion ASP.NET no pudo completarse: el Control de aplicaciones de este entorno bloqueo un ensamblado temporal. La precompilacion anterior al ajuste de contrasena si habia pasado. El guardado conectado a SQL Server aun no se ha ejecutado en este entorno.
+
+Para una demostracion local urgente: Acceso_Demo_Opcional.sql quita el cambio obligatorio y desbloquea solo las cuentas ficticias. No modifica contrasenas. No es necesario reinstalar la base.

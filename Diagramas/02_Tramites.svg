@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495" height="264" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 264" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495" height="264"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-264)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="25" y="210" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="191.373" y="239" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,478) scale(1,-1)">Solicitud y requisitos</text>
+			<text x="149.95749999999998" y="222" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,444) scale(1,-1)">Alumno selecciona concepto y presenta su PDF.</text>
+			<path d="M 247,210 L 247,198 Z" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="243 201, 247 196, 251 201" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,35%,32%); fill-rule: evenodd;"/>
+			<rect x="25" y="144" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="142.7695" y="173" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,346) scale(1,-1)">Evaluación previa, cuando corresponde</text>
+			<text x="121.68849999999999" y="156" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,312) scale(1,-1)">La oficina acepta, observa o rechaza; Dirección atiende becas.</text>
+			<path d="M 247,144 L 247,132 Z" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="243 135, 247 130, 251 135" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,35%,32%); fill-rule: evenodd;"/>
+			<rect x="25" y="78" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="157.7405" y="107" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,214) scale(1,-1)">Voucher y validación de Tesorería</text>
+			<text x="167.215" y="90" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,180) scale(1,-1)">Los trámites gratuitos omiten este paso.</text>
+			<path d="M 247,78 L 247,66 Z" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="243 69, 247 64, 251 69" style="stroke: rgb(7%,35%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,35%,32%); fill-rule: evenodd;"/>
+			<rect x="25" y="12" width="445" height="48" rx="7" ry="7" style="stroke: rgb(74%,81%,85%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="180.3675" y="41" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(9%,21%,30%); stroke:none;" transform="translate(0,82) scale(1,-1)">Revisión final y resultado</text>
+			<text x="134.4415" y="24" style="font-family: Helvetica; font-size: 9px;fill: rgb(25%,34%,41%); stroke:none;" transform="translate(0,48) scale(1,-1)">La oficina adjunta el documento de resultado y resuelve.</text>
+		</g>
+	</g>
+</svg>

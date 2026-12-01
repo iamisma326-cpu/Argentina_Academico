@@ -1,0 +1,42 @@
+VERIFICACIONES DE ESTA ENTREGA
+
+Argentina.PresentacionWeb: archivos y referencias presentes
+Argentina.LogicaNegocio: archivos y referencias presentes
+Argentina.AccesoDatos: archivos y referencias presentes
+Argentina.Entidades: archivos y referencias presentes
+14 cuentas iniciales: hash de contraseña coherente
+18 tablas; todos los datos estructurales se crean antes de los procedimientos
+Sin caracteres de reemplazo en código y documentación
+
+Argentina.Entidades
+
+Argentina.AccesoDatos
+
+Argentina.LogicaNegocio
+
+Argentina.PresentacionWeb
+
+Event bindings: 46
+MVC ASPX expression compilation: PASS
+
+SQL: Instalar.sql y Verificar_Flujo.sql analizados con Microsoft ScriptDom; cero errores sintácticos.
+
+OK: PDF admitido
+OK: PDF disfrazado rechazado
+OK: Archivo obligatorio
+OK: Limite PDF
+OK: Limite foto
+OK: Firma PNG
+OK: Extension y firma coinciden
+OK: Clave correcta
+OK: Clave incorrecta
+OK: Hash invalido
+OK: Cargo PDF
+OK: Salt aleatorio por cuenta
+OK: Hash de cuenta importada verificable
+OK: Clave temporal alterada rechazada
+OK: Hash con iteraciones inseguras rechazado
+TOTAL: 15
+
+Las 15 pruebas de funciones puras se ejecutaron en un entorno .NET 8 con proveedor de codificaciones Windows registrado en el arnés. El proyecto se compiló para .NET Framework 4.8.
+No se ejecutó SQL Server, IIS Express ni la precompilación ASP.NET completa. Verificar_Flujo.sql está preparado para ejecutarse en SSMS, pero no se ha ejecutado aquí.

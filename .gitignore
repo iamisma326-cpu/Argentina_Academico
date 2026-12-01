@@ -1,6 +1,10 @@
 ﻿**/.vs/
 **/bin/
 **/obj/
+
+# El bin del proyecto web sí va al repo (necesario para despliegue Static en hosting)
+!Proyecto/Argentina.PresentacionWeb/bin
+!Proyecto/Argentina.PresentacionWeb/bin/**
 **/packages/
 *.user
 *.suo

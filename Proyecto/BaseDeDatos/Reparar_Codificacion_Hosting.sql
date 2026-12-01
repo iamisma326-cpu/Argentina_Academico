@@ -56,3 +56,8 @@ PRINT N'TOTAL de filas reparadas: ' + CAST(@total AS nvarchar(10));
 
 -- Verificación rápida (debe mostrar los nombres SIN mojibake):
 SELECT Id, Nombre FROM dbo.Carreras ORDER BY Id;
+
+-- NOTA (2026-12-02): la conversión vía collation Latin1_General_100_CI_AS_SC_UTF8 de este
+-- script NO tuvo efecto en el MSSQL del hosting (los datos siguieron mojibakeados).
+-- Reparación efectiva pendiente: cadena de REPLACE byte a byte construida a partir del
+-- hex real de los datos (ver diagnóstico con CONVERT(VARCHAR, CAST(col AS VARBINARY), 2)).

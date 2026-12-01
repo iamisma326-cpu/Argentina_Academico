@@ -2,7 +2,7 @@
 <!doctype html>
 <html lang="es">
 <head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Panel · IESTP Argentina</title><link rel="stylesheet" href="<%: Url.Content("~/estilos.css") %>"/></head>
+<title>Panel · IESTP Argentina</title><link rel="stylesheet" href="<%: Url.Content("~/estilos.css?v=2") %>"/></head>
 <body>
 <header><img src="<%: Url.Content("~/escudo.gif?v=2") %>" alt="IESTP Argentina"/>
 <div><strong>IESTP Argentina</strong><small>Matrícula y Tesorería</small></div>

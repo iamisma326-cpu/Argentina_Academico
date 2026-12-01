@@ -16,10 +16,9 @@
 SET NOCOUNT ON;
 SET XACT_ABORT ON;
 
-BEGIN TRANSACTION;
-
 -- ---------------------------------------------------------------------
--- 1) Procedimiento actualizado (versión nueva del Instalar.sql)
+-- 1) Procedimiento actualizado (lote propio: CREATE PROCEDURE debe ir
+--    solo en su batch)
 -- ---------------------------------------------------------------------
 CREATE OR ALTER PROCEDURE CatalogoConfigurar
 @UsuarioId INT, @Codigo VARCHAR (10), @Fecha DATE, @Texto NVARCHAR (100)=''
@@ -55,8 +54,10 @@ VALUES           (@UsuarioId, N'Calendario actualizado', @Codigo);
 GO
 
 -- ---------------------------------------------------------------------
--- 2) Nombre del periodo activo
+-- 2) al 4) Datos (en una transacción)
 -- ---------------------------------------------------------------------
+BEGIN TRANSACTION;
+
 UPDATE Periodos
 SET    Nombre = CONCAT(N'2026-II · ', YEAR(GETDATE()))
 WHERE  Activo = 1

@@ -1,11 +1,10 @@
+-- VARIANTE PARA HOSTING v2 (MonsterASP.net): sin USE master, sin CREATE DATABASE y sin USE <bd>.
+-- El editor de consultas del hosting ya está conectado a la BD destino; ejecutar tal cual.
 -- VARIANTE PARA HOSTING (MonsterASP.net): igual que Instalar.sql pero sin USE master ni CREATE DATABASE.
 -- INSTALACIÓN COMPLETA PARA SSMS. Ejecutar todo con F5.
 -- Crea ArgentinaAcademico; no modifica ArgentinaWebForms.
 -- Datos ficticios y unidades ilustrativas para prácticas.
 -- Repetir conserva cuentas y documentos existentes; no reinicia contraseñas.
-USE ArgentinaAcademico;
-
-
 GO
 SET XACT_ABORT ON;
 SET ANSI_NULLS ON;
@@ -2816,7 +2815,6 @@ ELSE
 
 
 -- Ejecutar en SSMS. Conserva cuentas, documentos y contraseñas.
-USE ArgentinaAcademico;
 GO
 SET XACT_ABORT ON;
 GO

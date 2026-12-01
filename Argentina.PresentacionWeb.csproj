@@ -56,6 +56,8 @@
     </Compile>
     <Content Include="Error.html" />
     <Content Include="escudo.gif" />
+    <Content Include="escudo.png" />
+    <Content Include="escudo.jpg" />
     <Content Include="estilos.css" />
     <Content Include="Expediente.aspx" />
     <Compile Include="Expediente.aspx.cs">
